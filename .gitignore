@@ -1,0 +1,23 @@
+# PHP / Composer
+vendor/
+composer.lock
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# Local server artifacts
+*.cache
+
+# PHP env / config overrides
+.env
+.env.local
